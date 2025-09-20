@@ -1,0 +1,6 @@
+flask
+streamlit
+ultralytics
+opencv-python
+numpy
+requests
